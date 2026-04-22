@@ -15,7 +15,7 @@ const Report = () => {
         }
 
         // Assuming your report endpoint is /api/attendance/report
-        const response = await axios.get('http://localhost:5000/api/attendance/report', {
+        const response = await axios.get((process.env.REACT_APP_API_URL || 'http://localhost:5000/api') + '/attendance/report', {
           headers: {
             'Authorization': `Bearer ${token}`
           }

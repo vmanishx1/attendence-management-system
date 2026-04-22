@@ -10,7 +10,7 @@ function Login() {
   const handleLogin = async () => {
     try {
       const response = await axios.post(
-        "http://localhost:5000/api/login",
+        (process.env.REACT_APP_API_URL || 'http://localhost:5000/api') + '/login',
         { username, password }
       );
 

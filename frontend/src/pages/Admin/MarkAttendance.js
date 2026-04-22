@@ -1,6 +1,6 @@
-import React, { useState, useEffect, useContext, useCallback } from 'react';
+import React, { useState, useEffect, useContext } from 'react';
 import api from '../../api/axios';
-import { CheckCircle2, Circle, History, ClipboardList, Search, RefreshCw, AlertCircle } from 'lucide-react';
+import { CheckCircle2, Circle, History, ClipboardList, Search, AlertCircle } from 'lucide-react';
 import { ThemeContext } from '../../contexts/ThemeContext';
 
 /* ─── Correct Attendance Tab ─────────────────────────────────────────────── */

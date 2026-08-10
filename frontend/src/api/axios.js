@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: process.env.REACT_APP_API_URL || 'http://localhost:5001/api', // Backend base URL
+  baseURL: process.env.REACT_APP_API_URL || 'https://attendance-backend-manish.onrender.com/api', // Backend base URL
 });
 
 // Add a request interceptor

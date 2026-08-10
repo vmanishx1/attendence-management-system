@@ -41,7 +41,7 @@ const Login = () => {
   useEffect(() => {
     const check = async () => {
       try {
-        const res = await fetch((process.env.REACT_APP_API_URL || 'http://localhost:5001/api') + '/auth/login', {
+        const res = await fetch((process.env.REACT_APP_API_URL || 'https://attendance-backend-manish.onrender.com/api') + '/auth/login', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ username: '__check__', password: '__check__' }),
